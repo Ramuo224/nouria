@@ -1,5 +1,13 @@
 [
   {
+    "id": "quran-2-255",
+    "title": "Ayat Al-Kursi",
+    "category": "Protection",
+    "surah": 2,
+    "ayah": 255,
+    "endAyah": 255
+  },
+  {
     "id": "acceptation",
     "title": "Invocation pour l’acceptation",
     "category": "Famille et foyer",
@@ -281,7 +289,7 @@
   },
   {
     "id": "quran-21-87",
-    "title": "Invocation de Jonas",
+    "title": "Doua de Younous",
     "category": "Pardon",
     "surah": 21,
     "ayah": 87,

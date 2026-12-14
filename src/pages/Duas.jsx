@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import Header from '../components/Header.jsx'
+import Icon from '../components/Icon.jsx'
 import hadeethDuas from '../data/hadeethDuas.json'
 import quranDuas from '../data/quranDuas.json'
 import { getSurah } from '../services/quranApi.js'
@@ -11,6 +12,13 @@ const categories = [...new Set([
   ...hadeethDuas.map((dua) => dua.category),
 ])].sort((first, second) => first.localeCompare(second, 'fr'))
 const totalDuas = quranDuas.length + hadeethDuas.length
+const featuredDuas = [
+  { id: 'hadith-3008', title: 'Du matin', icon: 'sun' },
+  { id: 'hadith-3008', title: 'Du soir', icon: 'moon' },
+  { id: 'quran-2-255', title: 'Ayat Al-Kursi', icon: 'book' },
+  { id: 'hadith-bukhari-6369', title: 'Doua cœur brisé', icon: 'heart-crack' },
+  { id: 'quran-21-87', title: 'Doua Younous', icon: 'sparkle' },
+]
 
 function getAyahRangeText(edition, firstAyah, lastAyah) {
   const ayahs = edition?.ayahs.filter(
@@ -32,6 +40,7 @@ function Duas() {
   const [sourceFilter, setSourceFilter] = useState('all')
   const [categoryFilter, setCategoryFilter] = useState('all')
   const [search, setSearch] = useState('')
+  const [selectedFeaturedDua, setSelectedFeaturedDua] = useState(null)
 
   useEffect(() => {
     let cancelled = false
@@ -110,6 +119,18 @@ function Duas() {
     const searchText = `${item.title} ${item.arabic} ${item.french}`.toLocaleLowerCase('fr')
     return matchesSource && matchesCategory && searchText.includes(search.toLocaleLowerCase('fr'))
   })
+  const displayedItems = selectedFeaturedDua
+    ? items.filter((item) => item.id === selectedFeaturedDua.id)
+    : filteredItems
+
+  function selectFeaturedDua(dua) {
+    setSelectedFeaturedDua((selected) => (
+      selected?.title === dua.title ? null : dua
+    ))
+    setSourceFilter('all')
+    setCategoryFilter('all')
+    setSearch('')
+  }
 
   function toggleFavorite(id) {
     const nextFavorites = favorites.includes(id)
@@ -136,11 +157,30 @@ function Duas() {
 
   return (
     <main className="page">
-      <Header title="Invocations et rappels" icon="♡" />
+      <Header title="Invocations et rappels" icon="heart" />
       <p className="dua-intro">
         {totalDuas} contenus référencés : {quranDuas.length} passages du Coran et {hadeethDuas.length} hadiths authentiques
-        rapportés par Al-Bukhârî ou Muslim. Les traductions des hadiths proviennent de HadeethEnc.com et sont reproduites sans modification.
+        rapportés par Al-Bukhârî ou Muslim. Les références de chaque passage et invocation sont indiquées sur leur fiche.
       </p>
+
+      <section className="dua-featured" aria-label="Invocations à découvrir">
+        {featuredDuas.map((dua) => {
+          const isSelected = selectedFeaturedDua?.title === dua.title
+
+          return (
+            <button
+              className={isSelected ? 'dua-featured-button selected' : 'dua-featured-button'}
+              type="button"
+              key={dua.title}
+              onClick={() => selectFeaturedDua(dua)}
+              aria-pressed={isSelected}
+            >
+              <Icon className="dua-featured-icon" name={dua.icon} size={22} />
+              <span>{dua.title}</span>
+            </button>
+          )
+        })}
+      </section>
 
       <div className="dua-filters">
         <label>
@@ -171,7 +211,12 @@ function Duas() {
         </label>
       </div>
 
-      <p className="dua-results-count">{filteredItems.length} résultat(s) affiché(s).</p>
+      {selectedFeaturedDua && (
+        <button className="dua-show-all" type="button" onClick={() => setSelectedFeaturedDua(null)}>
+          Afficher toutes les invocations
+        </button>
+      )}
+      <p className="dua-results-count">{displayedItems.length} résultat(s) affiché(s).</p>
       {isLoading && <p className="status-message">Chargement des passages coraniques vérifiés...</p>}
       {error && (
         <div className="status-message error-message" role="alert">
@@ -184,20 +229,21 @@ function Duas() {
       {copyMessage && <p className="status-message" role="status">{copyMessage}</p>}
 
       <div className="duas-grid">
-        {filteredItems.map((dua) => {
+        {displayedItems.map((dua) => {
           const isFavorite = favorites.includes(dua.id)
+          const title = selectedFeaturedDua?.id === dua.id ? selectedFeaturedDua.title : dua.title
 
           return (
             <article className="dua-card" key={dua.id}>
               <div className="dua-card-heading">
-                <h2>{dua.title}</h2>
+                <h2>{title}</h2>
                 <button
                   type="button"
                   className={isFavorite ? 'dua-favorite selected' : 'dua-favorite'}
                   onClick={() => toggleFavorite(dua.id)}
                   aria-label={isFavorite ? 'Retirer des favoris' : 'Ajouter aux favoris'}
                 >
-                  {isFavorite ? '♥' : '♡'}
+                  <Icon name="heart" size={20} />
                 </button>
               </div>
               <small className="dua-category">{dua.category}</small>
@@ -224,7 +270,7 @@ function Duas() {
           )
         })}
       </div>
-      {!filteredItems.length && !isLoading && (
+      {!displayedItems.length && !isLoading && (
         <p className="status-message">Aucun contenu ne correspond à ces filtres.</p>
       )}
     </main>

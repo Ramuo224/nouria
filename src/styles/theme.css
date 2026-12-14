@@ -1,10 +1,10 @@
 :root {
-  --green-900: #06281c;
-  --green-800: #0b3b2a;
-  --green-700: #0f4d37;
-  --gold-500: #d4af37;
-  --gold-300: #f0d78c;
-  --gold-700: #a8842a;
+  --green-900: #031f15;
+  --green-800: #08412d;
+  --green-700: #0d5639;
+  --gold-500: #e2bd59;
+  --gold-300: #ffe6a2;
+  --gold-700: #ae842d;
   --cream: #f6edd2;
   --white: #ffffff;
   --radius-card: 16px;
@@ -26,14 +26,20 @@ body,
 body {
   font-family: 'Nunito', 'Lato', sans-serif;
   color: var(--white);
-  background: linear-gradient(180deg, var(--green-900), var(--green-800));
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(33, 100, 64, 0.4), transparent 54%),
+    repeating-linear-gradient(45deg, transparent 0 34px, rgba(255, 230, 162, 0.018) 34px 35px),
+    linear-gradient(180deg, #03170f, var(--green-900) 52%, #052b1d);
+  background-attachment: fixed;
 }
 
 .app-shell {
+  position: relative;
   min-height: 100vh;
   width: min(480px, 100%);
   margin: 0 auto;
   padding: 16px 16px 92px;
+  background: radial-gradient(ellipse at 50% 0, rgba(12, 88, 55, 0.22), transparent 64%);
 }
 
 .offline-banner {
@@ -60,9 +66,10 @@ body {
   align-items: center;
   border: var(--border-gold);
   border-radius: var(--radius-card);
-  background: var(--green-700);
+  background: linear-gradient(135deg, #0d5b3b, var(--green-800));
   padding: 6px;
   text-align: center;
+  box-shadow: 0 0 0 3px rgba(226, 189, 89, 0.08), 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
 .app-header h1 {
@@ -104,7 +111,8 @@ body {
   border: var(--border-gold);
   border-radius: var(--radius-card);
   color: var(--white);
-  background: var(--green-800);
+  background: linear-gradient(135deg, #0d5036, #062c1e);
+  box-shadow: inset 0 1px rgba(255, 230, 162, 0.08), 0 6px 16px rgba(0, 0, 0, 0.18);
   text-align: left;
   font: inherit;
 }
@@ -123,6 +131,16 @@ button.gold-card {
   color: var(--gold-500);
   font-size: 24px;
   text-align: center;
+}
+
+.gold-card-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.gold-card-chevron {
+  width: 20px;
+  height: 20px;
 }
 
 .gold-card.active .gold-card-icon,
@@ -181,8 +199,9 @@ button.gold-card {
   transform: translateX(-50%);
   border: var(--border-gold);
   border-radius: var(--radius-card);
-  background: var(--green-900);
+  background: linear-gradient(145deg, #07452e, var(--green-900));
   padding: 6px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
 }
 
 .nav-item {
@@ -197,9 +216,10 @@ button.gold-card {
   text-decoration: none;
 }
 
-.nav-item span {
-  font-size: 20px;
-  line-height: 1;
+.nav-item svg {
+  width: 21px;
+  height: 21px;
+  margin: 0 auto;
 }
 
 .nav-item small {
@@ -632,14 +652,16 @@ button.gold-card {
   border: var(--border-gold);
   border-radius: var(--radius-btn);
   color: var(--white);
-  background: var(--green-800);
+  background: linear-gradient(145deg, #0c5036, #062c1e);
   font: inherit;
   cursor: pointer;
+  box-shadow: inset 0 1px rgba(255, 230, 162, 0.08);
 }
 
-.quick-link span {
+.quick-link svg {
+  width: 24px;
+  height: 24px;
   color: var(--gold-500);
-  font-size: 22px;
 }
 
 .section-heading {
@@ -1154,6 +1176,49 @@ button.gold-card {
   text-align: center;
 }
 
+.dua-featured {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.dua-featured-button {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: var(--border-gold);
+  border-radius: var(--radius-btn);
+  padding: 10px;
+  color: var(--cream);
+  background: linear-gradient(145deg, #0c5036, #05291c);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: inset 0 1px rgba(255, 230, 162, 0.08);
+}
+
+.dua-featured-button:last-child {
+  grid-column: 1 / -1;
+}
+
+.dua-featured-button.selected {
+  color: var(--green-900);
+  background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+}
+
+.dua-featured-icon {
+  flex: 0 0 auto;
+  color: var(--gold-300);
+}
+
+.dua-featured-button.selected .dua-featured-icon {
+  color: var(--green-900);
+}
+
 .dua-filters {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -1195,7 +1260,8 @@ button.gold-card {
   border: var(--border-gold);
   border-radius: var(--radius-card);
   padding: 14px;
-  background: var(--green-800);
+  background: linear-gradient(145deg, #0b4a32, #05291c);
+  box-shadow: inset 0 1px rgba(255, 230, 162, 0.07), 0 8px 20px rgba(0, 0, 0, 0.16);
 }
 
 .dua-card-heading {
@@ -1232,6 +1298,26 @@ button.gold-card {
 .dua-favorite.selected {
   color: var(--green-900);
   background: var(--gold-500);
+}
+
+.dua-favorite svg {
+  vertical-align: middle;
+}
+
+.dua-favorite.selected svg {
+  fill: currentColor;
+}
+
+.dua-show-all {
+  display: block;
+  min-height: 40px;
+  margin: 0 auto;
+  border: 0;
+  color: var(--gold-300);
+  background: transparent;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
 }
 
 .dua-arabic {
@@ -1411,9 +1497,27 @@ button.gold-card {
 }
 
 .alphabet-card button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
   min-height: 38px;
   padding: 5px;
   font-size: 13px;
+}
+
+.alphabet-card button svg {
+  flex: 0 0 auto;
+}
+
+.secondary-button svg {
+  vertical-align: middle;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--gold-300);
+  outline-offset: 3px;
 }
 
 .letter-stepper,

@@ -23,7 +23,7 @@ function QuranMenu() {
       <GoldCard
         title="Apprendre le Coran pas à pas"
         subtitle="Six étapes d'apprentissage"
-        icon="♡"
+        icon="graduation"
         onClick={() => navigate('/coran/apprendre')}
       />
     </main>

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import GoldCard from '../components/GoldCard.jsx'
+import Icon from '../components/Icon.jsx'
 import Ornament from '../components/Ornament.jsx'
 import useLocation from '../hooks/useLocation.js'
 import usePrayerSchedule from '../hooks/usePrayerSchedule.js'
@@ -55,7 +56,7 @@ function Home() {
   return (
     <main className="page home-page">
       <div className="home-brand">
-        <span className="home-lantern" aria-hidden="true">☼</span>
+        <Icon className="home-lantern" name="mosque" size={42} />
         <h1 className="page-title">NOURIA</h1>
         <p>Je suis NOURIA, je suis ta foi, je suis là pour te guider.</p>
         <Ornament />
@@ -68,14 +69,14 @@ function Home() {
           : schedule.error || schedule.tomorrowError || (schedule.nextPrayer
             ? `${schedule.nextPrayer.time.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} · dans ${countdown}`
             : 'Autorise la position ou indique une ville dans Prières')}
-        icon="◷"
+        icon="clock"
         onClick={() => navigate('/prieres')}
       />
 
       <GoldCard
         title="Invocations et rappels"
         subtitle="Coran et hadiths authentifiés, sources exactes"
-        icon="♡"
+        icon="heart"
         onClick={() => navigate('/invocations')}
       />
 
@@ -110,15 +111,15 @@ function Home() {
 
       <div className="quick-links">
         {[
-          ['Coran', '/coran', '▤'],
-          ['Prières', '/prieres', '◷'],
-          ['Invocations', '/invocations', '♡'],
-          ['Apprendre', '/pratique', '◇'],
-          ['Questions', '/questions', '?'],
-          ['Enfants', '/enfants', '✦'],
+          ['Coran', '/coran', 'book'],
+          ['Prières', '/prieres', 'clock'],
+          ['Invocations', '/invocations', 'heart'],
+          ['Apprendre', '/pratique', 'graduation'],
+          ['Questions', '/questions', 'help'],
+          ['Enfants', '/enfants', 'sparkle'],
         ].map(([label, path, icon]) => (
           <button className="quick-link" type="button" key={path} onClick={() => navigate(path)}>
-            <span aria-hidden="true">{icon}</span>
+            <Icon name={icon} />
             {label}
           </button>
         ))}

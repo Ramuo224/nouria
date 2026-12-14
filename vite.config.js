@@ -13,7 +13,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
       injectManifest: {
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
+        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2,mp3}'],
       },
       manifest: {
         id: '/nouria/',
@@ -25,8 +25,8 @@ export default defineConfig({
         scope: '/nouria/',
         display: 'standalone',
         orientation: 'portrait',
-        background_color: '#06281c',
-        theme_color: '#0f4d37',
+        background_color: '#031f15',
+        theme_color: '#0d5639',
         icons: [
           {
             src: 'pwa-192x192.png',

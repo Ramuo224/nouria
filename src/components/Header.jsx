@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router-dom'
+import Icon from './Icon.jsx'
 
 function Header({ title, icon = '✦' }) {
   const navigate = useNavigate()
@@ -6,10 +7,10 @@ function Header({ title, icon = '✦' }) {
   return (
     <header className="app-header">
       <button className="header-button" type="button" onClick={() => navigate(-1)} aria-label="Retour">
-        ‹
+        <Icon name="arrow-left" size={22} />
       </button>
       <h1>{title}</h1>
-      <span className="header-icon" aria-hidden="true">{icon}</span>
+      <Icon className="header-icon" name={icon} size={22} />
     </header>
   )
 }

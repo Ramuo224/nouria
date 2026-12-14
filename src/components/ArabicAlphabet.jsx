@@ -1,4 +1,5 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import Icon from './Icon.jsx'
 
 const LETTERS = [
   { letter: 'ا', name: 'Alif', sound: 'ألف', forms: ['ا', 'ا', 'ـا', 'ـا'] },
@@ -36,52 +37,25 @@ const FORM_LABELS = ['Isolée', 'Début', 'Milieu', 'Fin']
 function ArabicAlphabet({ mode = 'grid' }) {
   const [selectedIndex, setSelectedIndex] = useState(0)
   const [audioMessage, setAudioMessage] = useState('')
-  const [arabicVoiceAvailable, setArabicVoiceAvailable] = useState(false)
+  const audioRef = useRef(null)
 
   useEffect(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return undefined
-
-    const synthesis = window.speechSynthesis
-    function updateVoices() {
-      setArabicVoiceAvailable(
-        synthesis.getVoices().some((voice) => /^ar([_-]|$)/i.test(voice.lang)),
-      )
-    }
-
-    updateVoices()
-    synthesis.addEventListener('voiceschanged', updateVoices)
-    return () => synthesis.removeEventListener('voiceschanged', updateVoices)
+    return () => audioRef.current?.pause()
   }, [])
 
-  function speakLetter(letter) {
-    if (
-      typeof window === 'undefined'
-      || !('speechSynthesis' in window)
-      || typeof SpeechSynthesisUtterance === 'undefined'
-    ) {
-      setAudioMessage('La lecture vocale n’est pas disponible sur ce navigateur.')
-      return
+  function speakLetter(index) {
+    audioRef.current?.pause()
+    const audioUrl = `${import.meta.env.BASE_URL}audio/alphabet/${String(index + 1).padStart(2, '0')}.mp3`
+    const audio = new Audio(audioUrl)
+    audioRef.current = audio
+    audio.onplaying = () => setAudioMessage('')
+    audio.onended = () => setAudioMessage('')
+    audio.onerror = () => {
+      setAudioMessage('La lecture audio de cette lettre a échoué.')
     }
-
-    const synthesis = window.speechSynthesis
-    const voice = synthesis.getVoices().find(
-      (availableVoice) => /^ar([_-]|$)/i.test(availableVoice.lang),
-    )
-    if (!voice) {
-      setAudioMessage('Aucune voix arabe n’est installée dans ce navigateur. Active une voix arabe dans les réglages de synthèse vocale, puis réessaie.')
-      return
-    }
-
-    synthesis.cancel()
-    const utterance = new SpeechSynthesisUtterance(letter.sound)
-    utterance.lang = voice.lang
-    utterance.voice = voice
-    utterance.onstart = () => setAudioMessage('')
-    utterance.onerror = () => {
-      setAudioMessage('La lecture vocale de cette lettre a échoué.')
-    }
-    utterance.onend = () => setAudioMessage('')
-    synthesis.speak(utterance)
+    audio.play().catch(() => {
+      setAudioMessage('La lecture audio de cette lettre a échoué.')
+    })
   }
 
   if (mode === 'forms') {
@@ -117,7 +91,8 @@ function ArabicAlphabet({ mode = 'grid' }) {
               </div>
             ))}
           </div>
-          <button className="secondary-button" type="button" onClick={() => speakLetter(selectedLetter)}>
+          <button className="secondary-button" type="button" onClick={() => speakLetter(selectedIndex)}>
+            <Icon name="audio" size={18} />
             Écouter le nom
           </button>
         </article>
@@ -129,21 +104,17 @@ function ArabicAlphabet({ mode = 'grid' }) {
   return (
     <section className="alphabet-lesson">
       <div className="arabic-alphabet-grid">
-        {LETTERS.map((letter) => (
+        {LETTERS.map((letter, index) => (
           <article className="alphabet-card" key={letter.letter}>
             <span className="arabic-text" lang="ar" dir="rtl">{letter.letter}</span>
             <strong>{letter.name}</strong>
-            <button type="button" onClick={() => speakLetter(letter)} aria-label={`Écouter ${letter.name}`}>
+            <button type="button" onClick={() => speakLetter(index)} aria-label={`Écouter ${letter.name}`}>
+              <Icon name="audio" size={16} />
               Écouter
             </button>
           </article>
         ))}
       </div>
-      {!arabicVoiceAvailable && (
-        <p className="status-message" role="status">
-          Une voix arabe doit être installée sur l’appareil pour écouter les lettres.
-        </p>
-      )}
       {audioMessage && <p className="status-message" role="status">{audioMessage}</p>}
     </section>
   )

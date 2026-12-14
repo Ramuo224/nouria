@@ -1,9 +1,11 @@
+import Icon from './Icon.jsx'
+
 function Ornament() {
   return (
     <div className="ornament" aria-hidden="true">
-      <span>☾</span>
-      <span className="ornament-mosque">▥</span>
-      <span>✦</span>
+      <Icon name="moon" />
+      <Icon className="ornament-mosque" name="mosque" />
+      <Icon name="sparkle" />
     </div>
   )
 }
