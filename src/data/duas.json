@@ -1,0 +1,14 @@
+[
+  {"id":"matin-01","category":"matin","title":"Invocation du matin","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"soir-01","category":"soir","title":"Invocation du soir","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"reveil-01","category":"reveil","title":"Au réveil","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"sommeil-01","category":"sommeil","title":"Avant de dormir","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"repas-01","category":"repas","title":"Avant de manger","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"priere-01","category":"apres-priere","title":"Après la prière","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"ayat-kursi","category":"protection","title":"Ayat Al-Kursi","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"younous-01","category":"coran","title":"Doua de Younous","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"coeur-01","category":"famille","title":"Doua pour réparer un cœur brisé","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"famille-01","category":"famille","title":"Doua pour la famille","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"sante-mentale-01","category":"sante","title":"Doua pour la santé mentale","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false},
+  {"id":"protection-01","category":"protection","title":"Protection par le Nom d’Allah","arabic":"","transliteration":"","french":"","source":"","repeat":1,"validated":false}
+]

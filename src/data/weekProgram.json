@@ -1,0 +1,9 @@
+[
+  {"dayNumber":1,"day":"Lundi","action":"Jeûne du lundi, prière et dhikr"},
+  {"dayNumber":2,"day":"Mardi","action":"Faire du bien, aider"},
+  {"dayNumber":3,"day":"Mercredi","action":"Apprendre et méditer le Coran"},
+  {"dayNumber":4,"day":"Jeudi","action":"Jeûne du jeudi et pardon"},
+  {"dayNumber":5,"day":"Vendredi","action":"Grand bain, aller tôt à la mosquée, lire la sourate Al-Kahf"},
+  {"dayNumber":6,"day":"Samedi","action":"Repos, famille et bonnes œuvres"},
+  {"dayNumber":7,"day":"Dimanche","action":"Préparer la semaine, prière et gratitude"}
+]

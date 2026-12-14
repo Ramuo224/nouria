@@ -1,0 +1,16 @@
+export function readStorage(key, fallback = null) {
+  try {
+    const value = localStorage.getItem(key)
+    return value === null ? fallback : JSON.parse(value)
+  } catch {
+    return fallback
+  }
+}
+
+export function writeStorage(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value))
+  } catch {
+    // L'application reste utilisable si le stockage est indisponible.
+  }
+}

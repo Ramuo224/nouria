@@ -1,0 +1,153 @@
+[
+  {
+    "id": "names99",
+    "title": "Les 99 Noms d’Allah",
+    "content": [],
+    "source": "Aladhan fournit les noms arabes et leur translittération, mais pas de traduction française dans cette réponse API. Les sens français ne sont donc pas affichés sans source adaptée.",
+    "sources": [
+      {
+        "label": "Liste des noms — API Aladhan",
+        "url": "https://api.aladhan.com/v1/asmaAlHusna"
+      }
+    ],
+    "validated": false
+  },
+  {
+    "id": "adhkar",
+    "title": "Après chaque prière (adhkar)",
+    "content": [
+      "Une formule rapportée après la prière obligatoire : Subḥān Allāh 33 fois, al-ḥamdu li-llāh 33 fois et Allāhu akbar 33 fois.",
+      "Pour compléter à 100 : Lā ilāha illa Allāh, waḥdahu lā sharīka lah, lahu l-mulku wa lahu l-ḥamdu, wa huwa ʿalā kulli shayʾin qadīr.",
+      "Ce récit décrit une formule transmise ; d’autres formulations authentiques existent."
+    ],
+    "source": "Sahih Muslim 597a.",
+    "sources": [
+      {
+        "label": "Sahih Muslim 597a — dhikr après la prière",
+        "url": "https://sunnah.com/muslim:597a"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "ablutions",
+    "title": "Grandes et petites ablutions (Ghusl et Wudu)",
+    "content": [
+      "Wudu — exemple rapporté : laver les mains.",
+      "Rincer la bouche.",
+      "Nettoyer le nez.",
+      "Laver le visage.",
+      "Laver le bras droit jusqu’au coude.",
+      "Laver le bras gauche jusqu’au coude.",
+      "Passer les mains mouillées sur la tête.",
+      "Laver les pieds jusqu’aux chevilles."
+    ],
+    "source": "Coran 5:6 et Sahih al-Bukhari 159 décrivent les éléments et un exemple de wudu. Les détails d’application peuvent varier selon les écoles ; cette fiche est un repère d’apprentissage, pas une fatwa.",
+    "sources": [
+      {
+        "label": "Coran 5:6 — purification",
+        "url": "https://quran.com/5/6?translations=31"
+      },
+      {
+        "label": "Sahih al-Bukhari 159 — description du wudu",
+        "url": "https://sunnah.com/bukhari:159"
+      },
+      {
+        "label": "Sahih al-Bukhari 248 — description du ghusl",
+        "url": "https://sunnah.com/bukhari:248"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "ghusl",
+    "title": "Le ghusl (grande ablution)",
+    "content": [
+      "Le récit de ‘Aïcha décrit le Prophète lavant d’abord ses mains.",
+      "Il faisait ensuite les ablutions comme pour la prière.",
+      "Il passait ses doigts mouillés à la racine des cheveux.",
+      "Il versait trois poignées d’eau sur sa tête.",
+      "Il lavait ensuite l’ensemble du corps."
+    ],
+    "source": "Résumé de Sahih al-Bukhari 248, qui rapporte une manière de faire le ghusl après l’état de janâba. Les détails d’application peuvent varier selon les écoles.",
+    "sources": [
+      {
+        "label": "Sahih al-Bukhari 248 — description du ghusl",
+        "url": "https://sunnah.com/bukhari:248"
+      },
+      {
+        "label": "Coran 5:6 — purification après l’état de janâba",
+        "url": "https://quran.com/5/6?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "salat",
+    "title": "Apprendre à faire la prière (Salat)",
+    "content": [
+      "Commencer debout par le takbîr.",
+      "Réciter ce que l’on connaît du Coran.",
+      "S’incliner jusqu’à être posé dans l’inclinaison.",
+      "Se redresser et se tenir droit.",
+      "Se prosterner avec calme.",
+      "S’asseoir avec calme, puis se prosterner de nouveau.",
+      "Répéter ces mouvements dans la prière sans se hâter.",
+      "Cette description ne détaille pas toutes les variantes de récitation et de fin de prière : apprendre les gestes complets avec une personne qualifiée."
+    ],
+    "source": "Sahih al-Bukhari 757 décrit les mouvements et insiste sur le calme. Les détails pratiques peuvent varier selon les écoles.",
+    "sources": [
+      {
+        "label": "Sahih al-Bukhari 757 — enseignement des mouvements de la prière",
+        "url": "https://sunnah.com/bukhari:757"
+      },
+      {
+        "label": "Sahih al-Bukhari 631 — « Priez comme vous m’avez vu prier »",
+        "url": "https://sunnah.com/bukhari:631"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "halal",
+    "title": "Apprendre les pratiques halal",
+    "content": [
+      "Le Coran demande de consommer ce qui est licite et bon.",
+      "Il met en garde contre le fait d’interdire sans droit ce qu’Allah a rendu licite.",
+      "Ces versets donnent des principes généraux, pas une décision sur chaque produit ou situation.",
+      "Pour un cas particulier ou une divergence, demander à une personne qualifiée."
+    ],
+    "source": "Coran 2:168 et 5:87-88. Cette fiche résume des principes généraux et ne remplace pas un avis religieux adapté.",
+    "sources": [
+      {
+        "label": "Coran 2:168 — licite et bon",
+        "url": "https://quran.com/2/168?translations=31"
+      },
+      {
+        "label": "Coran 5:87 — ne pas interdire les bonnes choses licites",
+        "url": "https://quran.com/5/87?translations=31"
+      },
+      {
+        "label": "Coran 5:88 — consommer ce qui est licite et bon",
+        "url": "https://quran.com/5/88?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "dhikr",
+    "title": "Dhikr quotidien",
+    "content": [
+      "Subḥān Allāhi wa biḥamdih — « Gloire et louange à Allah ».",
+      "Un hadith authentique rapporte cette formule 100 fois dans la journée. Le compteur est un aide-mémoire, pas une obligation."
+    ],
+    "source": "Sahih al-Bukhari 6405.",
+    "sources": [
+      {
+        "label": "Sahih al-Bukhari 6405 — formule de dhikr quotidienne",
+        "url": "https://sunnah.com/bukhari:6405"
+      }
+    ],
+    "validated": true
+  }
+]

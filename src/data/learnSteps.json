@@ -1,0 +1,8 @@
+[
+  {"id":1,"title":"Apprendre l’alphabet arabe","description":"Grille des 28 lettres, leur nom et un bouton audio.","completed":false},
+  {"id":2,"title":"Apprendre les lettres","description":"Reconnaître les formes isolée, début, milieu et fin.","completed":false},
+  {"id":3,"title":"Apprendre les mots","description":"Premiers mots simples avec découpage lettre par lettre.","completed":false},
+  {"id":4,"title":"Apprendre les versets","description":"Versets courts ; explications de tajwid en attente d’une source fiable.","completed":false},
+  {"id":5,"title":"Mémoriser Sourate Al-Fatiha","description":"Écouter, répéter, cacher le texte et se tester verset par verset.","completed":false},
+  {"id":6,"title":"Mémoriser les petites sourates","description":"Al-Ikhlas, Al-Falaq et An-Nas avec la même méthode.","completed":false}
+]

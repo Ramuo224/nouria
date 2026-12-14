@@ -1,0 +1,546 @@
+[
+  {
+    "id": "acceptation",
+    "title": "Invocation pour l’acceptation",
+    "category": "Famille et foyer",
+    "surah": 2,
+    "ayah": 127,
+    "endAyah": 127
+  },
+  {
+    "id": "famille",
+    "title": "Invocation pour la famille",
+    "category": "Famille et foyer",
+    "surah": 2,
+    "ayah": 128,
+    "endAyah": 128
+  },
+  {
+    "id": "bien",
+    "title": "Invocation pour le bien",
+    "category": "Bien dans cette vie et l’au-delà",
+    "surah": 2,
+    "ayah": 201,
+    "endAyah": 201
+  },
+  {
+    "id": "patience",
+    "title": "Invocation de patience",
+    "category": "Patience et secours",
+    "surah": 2,
+    "ayah": 250,
+    "endAyah": 250
+  },
+  {
+    "id": "pardon",
+    "title": "Invocation de pardon",
+    "category": "Pardon",
+    "surah": 2,
+    "ayah": 286,
+    "endAyah": 286
+  },
+  {
+    "id": "quran-3-8",
+    "title": "Invocation pour rester sur la bonne voie",
+    "category": "Guidance",
+    "surah": 3,
+    "ayah": 8,
+    "endAyah": 8
+  },
+  {
+    "id": "quran-3-9",
+    "title": "Invocation pour le Jour du rassemblement",
+    "category": "L’au-delà",
+    "surah": 3,
+    "ayah": 9,
+    "endAyah": 9
+  },
+  {
+    "id": "quran-3-16",
+    "title": "Invocation pour le pardon",
+    "category": "Pardon",
+    "surah": 3,
+    "ayah": 16,
+    "endAyah": 16
+  },
+  {
+    "id": "quran-3-26",
+    "title": "Invocation au Maître de la royauté",
+    "category": "Foi et louange",
+    "surah": 3,
+    "ayah": 26,
+    "endAyah": 27
+  },
+  {
+    "id": "quran-3-38",
+    "title": "Invocation pour une descendance bénie",
+    "category": "Famille et foyer",
+    "surah": 3,
+    "ayah": 38,
+    "endAyah": 38
+  },
+  {
+    "id": "quran-3-53",
+    "title": "Invocation pour être compté parmi les témoins",
+    "category": "Foi et louange",
+    "surah": 3,
+    "ayah": 53,
+    "endAyah": 53
+  },
+  {
+    "id": "quran-3-147",
+    "title": "Invocation de pardon et de fermeté",
+    "category": "Patience et secours",
+    "surah": 3,
+    "ayah": 147,
+    "endAyah": 147
+  },
+  {
+    "id": "quran-3-191",
+    "title": "Invocation pour être préservé du Feu",
+    "category": "Protection",
+    "surah": 3,
+    "ayah": 191,
+    "endAyah": 194
+  },
+  {
+    "id": "quran-4-75",
+    "title": "Invocation des opprimés",
+    "category": "Patience et secours",
+    "surah": 4,
+    "ayah": 75,
+    "endAyah": 75
+  },
+  {
+    "id": "quran-5-83",
+    "title": "Invocation pour être inscrit parmi les témoins",
+    "category": "Foi et louange",
+    "surah": 5,
+    "ayah": 83,
+    "endAyah": 83
+  },
+  {
+    "id": "quran-7-23",
+    "title": "Invocation d’Adam et de son épouse",
+    "category": "Pardon",
+    "surah": 7,
+    "ayah": 23,
+    "endAyah": 23
+  },
+  {
+    "id": "quran-7-47",
+    "title": "Invocation pour ne pas être parmi les injustes",
+    "category": "Protection",
+    "surah": 7,
+    "ayah": 47,
+    "endAyah": 47
+  },
+  {
+    "id": "quran-7-89",
+    "title": "Invocation pour un jugement juste",
+    "category": "Justice",
+    "surah": 7,
+    "ayah": 89,
+    "endAyah": 89
+  },
+  {
+    "id": "quran-7-126",
+    "title": "Invocation de patience et de soumission",
+    "category": "Patience et secours",
+    "surah": 7,
+    "ayah": 126,
+    "endAyah": 126
+  },
+  {
+    "id": "quran-7-151",
+    "title": "Invocation de pardon pour soi-même et son frère",
+    "category": "Pardon",
+    "surah": 7,
+    "ayah": 151,
+    "endAyah": 151
+  },
+  {
+    "id": "quran-7-155",
+    "title": "Invocation de pardon et de miséricorde",
+    "category": "Pardon",
+    "surah": 7,
+    "ayah": 155,
+    "endAyah": 156
+  },
+  {
+    "id": "quran-10-85",
+    "title": "Invocation pour ne pas être éprouvé par les injustes",
+    "category": "Protection",
+    "surah": 10,
+    "ayah": 85,
+    "endAyah": 86
+  },
+  {
+    "id": "quran-10-88",
+    "title": "Invocation de Moïse contre Pharaon",
+    "category": "Justice",
+    "surah": 10,
+    "ayah": 88,
+    "endAyah": 88
+  },
+  {
+    "id": "quran-11-45",
+    "title": "Invocation de Noé pour son fils",
+    "category": "Famille et foyer",
+    "surah": 11,
+    "ayah": 45,
+    "endAyah": 45
+  },
+  {
+    "id": "quran-11-47",
+    "title": "Invocation de repentir de Noé",
+    "category": "Pardon",
+    "surah": 11,
+    "ayah": 47,
+    "endAyah": 47
+  },
+  {
+    "id": "quran-12-101",
+    "title": "Invocation de Joseph pour une bonne fin",
+    "category": "Bien dans cette vie et l’au-delà",
+    "surah": 12,
+    "ayah": 101,
+    "endAyah": 101
+  },
+  {
+    "id": "quran-14-35",
+    "title": "Invocation d’Ibrâhîm pour la sécurité de la cité",
+    "category": "Famille et foyer",
+    "surah": 14,
+    "ayah": 35,
+    "endAyah": 41
+  },
+  {
+    "id": "quran-17-24",
+    "title": "Invocation pour ses parents",
+    "category": "Famille et foyer",
+    "surah": 17,
+    "ayah": 24,
+    "endAyah": 24
+  },
+  {
+    "id": "quran-17-80",
+    "title": "Invocation pour un départ et une arrivée véridiques",
+    "category": "Guidance",
+    "surah": 17,
+    "ayah": 80,
+    "endAyah": 80
+  },
+  {
+    "id": "quran-18-10",
+    "title": "Invocation des jeunes gens de la caverne",
+    "category": "Protection",
+    "surah": 18,
+    "ayah": 10,
+    "endAyah": 10
+  },
+  {
+    "id": "quran-19-4",
+    "title": "Invocation de Zacharie pour une descendance",
+    "category": "Famille et foyer",
+    "surah": 19,
+    "ayah": 4,
+    "endAyah": 6
+  },
+  {
+    "id": "quran-20-25",
+    "title": "Invocation de Moïse pour être aidé dans sa mission",
+    "category": "Patience et secours",
+    "surah": 20,
+    "ayah": 25,
+    "endAyah": 35
+  },
+  {
+    "id": "quran-20-45",
+    "title": "Invocation de Moïse et Aaron pour être préservés",
+    "category": "Protection",
+    "surah": 20,
+    "ayah": 45,
+    "endAyah": 45
+  },
+  {
+    "id": "quran-20-114",
+    "title": "Invocation pour accroître sa connaissance",
+    "category": "Savoir",
+    "surah": 20,
+    "ayah": 114,
+    "endAyah": 114
+  },
+  {
+    "id": "quran-21-83",
+    "title": "Invocation de Job dans l’épreuve",
+    "category": "Patience et secours",
+    "surah": 21,
+    "ayah": 83,
+    "endAyah": 83
+  },
+  {
+    "id": "quran-21-87",
+    "title": "Invocation de Jonas",
+    "category": "Pardon",
+    "surah": 21,
+    "ayah": 87,
+    "endAyah": 87
+  },
+  {
+    "id": "quran-21-89",
+    "title": "Invocation de Zacharie",
+    "category": "Famille et foyer",
+    "surah": 21,
+    "ayah": 89,
+    "endAyah": 89
+  },
+  {
+    "id": "quran-23-26",
+    "title": "Invocation de Noé pour être secouru",
+    "category": "Patience et secours",
+    "surah": 23,
+    "ayah": 26,
+    "endAyah": 26
+  },
+  {
+    "id": "quran-23-29",
+    "title": "Invocation en débarquant",
+    "category": "Voyage",
+    "surah": 23,
+    "ayah": 29,
+    "endAyah": 29
+  },
+  {
+    "id": "quran-23-39",
+    "title": "Invocation d’un messager pour obtenir le secours",
+    "category": "Patience et secours",
+    "surah": 23,
+    "ayah": 39,
+    "endAyah": 39
+  },
+  {
+    "id": "quran-23-93",
+    "title": "Invocation pour être préservé des injustes",
+    "category": "Protection",
+    "surah": 23,
+    "ayah": 93,
+    "endAyah": 94
+  },
+  {
+    "id": "quran-23-97",
+    "title": "Invocation pour se protéger des suggestions des diables",
+    "category": "Protection",
+    "surah": 23,
+    "ayah": 97,
+    "endAyah": 98
+  },
+  {
+    "id": "quran-23-109",
+    "title": "Invocation pour obtenir le pardon et la miséricorde",
+    "category": "Pardon",
+    "surah": 23,
+    "ayah": 109,
+    "endAyah": 109
+  },
+  {
+    "id": "quran-23-118",
+    "title": "Invocation pour obtenir le pardon et la miséricorde",
+    "category": "Pardon",
+    "surah": 23,
+    "ayah": 118,
+    "endAyah": 118
+  },
+  {
+    "id": "quran-25-65",
+    "title": "Invocation pour être préservé du châtiment",
+    "category": "Protection",
+    "surah": 25,
+    "ayah": 65,
+    "endAyah": 66
+  },
+  {
+    "id": "quran-25-74",
+    "title": "Invocation pour sa famille et sa descendance",
+    "category": "Famille et foyer",
+    "surah": 25,
+    "ayah": 74,
+    "endAyah": 74
+  },
+  {
+    "id": "quran-26-83",
+    "title": "Invocation d’Ibrâhîm pour la sagesse et la bonne fin",
+    "category": "Guidance",
+    "surah": 26,
+    "ayah": 83,
+    "endAyah": 89
+  },
+  {
+    "id": "quran-27-19",
+    "title": "Invocation de Salomon pour la gratitude",
+    "category": "Foi et louange",
+    "surah": 27,
+    "ayah": 19,
+    "endAyah": 19
+  },
+  {
+    "id": "quran-28-16",
+    "title": "Invocation de Moïse pour le pardon",
+    "category": "Pardon",
+    "surah": 28,
+    "ayah": 16,
+    "endAyah": 16
+  },
+  {
+    "id": "quran-28-21",
+    "title": "Invocation de Moïse pour être sauvé",
+    "category": "Protection",
+    "surah": 28,
+    "ayah": 21,
+    "endAyah": 21
+  },
+  {
+    "id": "quran-28-24",
+    "title": "Invocation de Moïse pour recevoir le bien",
+    "category": "Bien dans cette vie et l’au-delà",
+    "surah": 28,
+    "ayah": 24,
+    "endAyah": 24
+  },
+  {
+    "id": "quran-29-30",
+    "title": "Invocation de Loth contre la corruption",
+    "category": "Justice",
+    "surah": 29,
+    "ayah": 30,
+    "endAyah": 30
+  },
+  {
+    "id": "quran-37-100",
+    "title": "Invocation d’Ibrâhîm pour une descendance",
+    "category": "Famille et foyer",
+    "surah": 37,
+    "ayah": 100,
+    "endAyah": 100
+  },
+  {
+    "id": "quran-38-35",
+    "title": "Invocation de Salomon",
+    "category": "Bien dans cette vie et l’au-delà",
+    "surah": 38,
+    "ayah": 35,
+    "endAyah": 35
+  },
+  {
+    "id": "quran-38-41",
+    "title": "Invocation de Job face à l’épreuve",
+    "category": "Patience et secours",
+    "surah": 38,
+    "ayah": 41,
+    "endAyah": 41
+  },
+  {
+    "id": "quran-39-46",
+    "title": "Invocation pour qu’Allah juge entre les serviteurs",
+    "category": "Justice",
+    "surah": 39,
+    "ayah": 46,
+    "endAyah": 46
+  },
+  {
+    "id": "quran-40-7",
+    "title": "Invocation des anges pour les croyants",
+    "category": "Pardon",
+    "surah": 40,
+    "ayah": 7,
+    "endAyah": 9
+  },
+  {
+    "id": "quran-40-27",
+    "title": "Invocation de Moïse pour être protégé",
+    "category": "Protection",
+    "surah": 40,
+    "ayah": 27,
+    "endAyah": 27
+  },
+  {
+    "id": "quran-43-13",
+    "title": "Rappel en voyage",
+    "category": "Voyage",
+    "surah": 43,
+    "ayah": 13,
+    "endAyah": 14
+  },
+  {
+    "id": "quran-44-12",
+    "title": "Invocation face au châtiment",
+    "category": "Patience et secours",
+    "surah": 44,
+    "ayah": 12,
+    "endAyah": 12
+  },
+  {
+    "id": "quran-54-10",
+    "title": "Invocation de Noé pour obtenir le secours",
+    "category": "Patience et secours",
+    "surah": 54,
+    "ayah": 10,
+    "endAyah": 10
+  },
+  {
+    "id": "quran-59-10",
+    "title": "Invocation pour les croyants qui nous ont précédés",
+    "category": "Pardon",
+    "surah": 59,
+    "ayah": 10,
+    "endAyah": 10
+  },
+  {
+    "id": "quran-60-4",
+    "title": "Invocation d’Ibrâhîm et de ses compagnons",
+    "category": "Foi et louange",
+    "surah": 60,
+    "ayah": 4,
+    "endAyah": 4
+  },
+  {
+    "id": "quran-60-5",
+    "title": "Invocation pour ne pas être une épreuve",
+    "category": "Protection",
+    "surah": 60,
+    "ayah": 5,
+    "endAyah": 5
+  },
+  {
+    "id": "quran-66-8",
+    "title": "Invocation de repentir et de lumière",
+    "category": "Pardon",
+    "surah": 66,
+    "ayah": 8,
+    "endAyah": 8
+  },
+  {
+    "id": "quran-71-28",
+    "title": "Invocation de Noé pour sa famille et les croyants",
+    "category": "Famille et foyer",
+    "surah": 71,
+    "ayah": 28,
+    "endAyah": 28
+  },
+  {
+    "id": "quran-113-1",
+    "title": "Invocation de protection contre le mal",
+    "category": "Protection",
+    "surah": 113,
+    "ayah": 1,
+    "endAyah": 5
+  },
+  {
+    "id": "quran-114-1",
+    "title": "Invocation de protection contre les suggestions",
+    "category": "Protection",
+    "surah": 114,
+    "ayah": 1,
+    "endAyah": 6
+  }
+]

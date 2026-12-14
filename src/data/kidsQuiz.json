@@ -1,0 +1,44 @@
+[
+  {
+    "id": "quiz-01",
+    "question": "Dans la sourate Al-Ikhlâs, qui est décrit comme Unique ?",
+    "choices": ["Allah", "Mûsâ", "Nûh"],
+    "correctAnswer": 0,
+    "source": "La réponse est donnée dans le Coran 112:1.",
+    "sources": [
+      {
+        "label": "Coran 112:1",
+        "url": "https://quran.com/112/1?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "quiz-02",
+    "question": "Vers quelle direction le Coran demande-t-il de se tourner pour la prière ?",
+    "choices": ["La Mosquée Sacrée", "Le mont Sinaï", "La mer"],
+    "correctAnswer": 0,
+    "source": "La direction est indiquée dans le Coran 2:144.",
+    "sources": [
+      {
+        "label": "Coran 2:144",
+        "url": "https://quran.com/2/144?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "quiz-03",
+    "question": "Quel mot ouvre le verset 96:1 ?",
+    "choices": ["Lis", "Écoute", "Voyage"],
+    "correctAnswer": 0,
+    "source": "Le premier mot traduit du Coran 96:1 est « Lis ».",
+    "sources": [
+      {
+        "label": "Coran 96:1",
+        "url": "https://quran.com/96/1?translations=31"
+      }
+    ],
+    "validated": true
+  }
+]

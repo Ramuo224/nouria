@@ -1,0 +1,44 @@
+[
+  {
+    "id": "histoire-01",
+    "title": "Yûsuf : patience et pardon",
+    "summary": "Le récit de Yûsuf, de son rêve à la réunion avec sa famille.",
+    "content": "Yûsuf confie un rêve à son père. Ses frères l’éloignent de sa famille et il traverse ensuite plusieurs épreuves. Il garde confiance en Allah. Plus tard, il retrouve son père et ses frères et choisit de leur pardonner. Ce résumé reprend le récit coranique sans ajouter de détails extérieurs.",
+    "source": "Résumé original fondé sur le récit de Yûsuf dans le Coran.",
+    "sources": [
+      {
+        "label": "Coran, sourate Yûsuf 12:4-101",
+        "url": "https://quran.com/12?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "histoire-02",
+    "title": "Mûsâ : protégé dès son enfance",
+    "summary": "Le récit coranique de Mûsâ enfant et de son retour auprès de sa mère.",
+    "content": "Quand Mûsâ est bébé, sa mère reçoit l’inspiration de le déposer dans un coffre sur le fleuve et de ne pas désespérer. Il est recueilli par la famille de Pharaon. Allah fait ensuite qu’il retourne auprès de sa mère, afin qu’elle soit rassurée. Ces phrases résument les versets cités.",
+    "source": "Résumé original fondé sur le récit coranique de Mûsâ.",
+    "sources": [
+      {
+        "label": "Coran, Al-Qasas 28:7-14",
+        "url": "https://quran.com/28/7-14?translations=31"
+      }
+    ],
+    "validated": true
+  },
+  {
+    "id": "histoire-03",
+    "title": "Nûh : construire l’arche",
+    "summary": "Nûh avertit son peuple et construit l’arche sur ordre d’Allah.",
+    "content": "Nûh appelle son peuple à adorer Allah et l’avertit. Alors que peu de personnes le suivent, Allah lui ordonne de construire l’arche. Nûh et les croyants qui l’accompagnent sont sauvés du déluge. Le récit insiste sur la patience et la confiance en Allah.",
+    "source": "Résumé original fondé sur le récit coranique de Nûh.",
+    "sources": [
+      {
+        "label": "Coran, Hûd 11:25-49",
+        "url": "https://quran.com/11/25-49?translations=31"
+      }
+    ],
+    "validated": true
+  }
+]
